@@ -691,6 +691,612 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Whether you\'re looking for a consultation or project management — our team is ready.'**
   String get contactSubtitle;
+
+  /// No description provided for @estimatorTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Estimate Your Project'**
+  String get estimatorTitle;
+
+  /// No description provided for @estStepType.
+  ///
+  /// In en, this message translates to:
+  /// **'Building Type'**
+  String get estStepType;
+
+  /// No description provided for @estStepFloors.
+  ///
+  /// In en, this message translates to:
+  /// **'Number of Floors'**
+  String get estStepFloors;
+
+  /// No description provided for @estStepArea.
+  ///
+  /// In en, this message translates to:
+  /// **'Area (sqm)'**
+  String get estStepArea;
+
+  /// No description provided for @estStepFinish.
+  ///
+  /// In en, this message translates to:
+  /// **'Finish Level'**
+  String get estStepFinish;
+
+  /// No description provided for @estVilla.
+  ///
+  /// In en, this message translates to:
+  /// **'Villa'**
+  String get estVilla;
+
+  /// No description provided for @estBuilding.
+  ///
+  /// In en, this message translates to:
+  /// **'Building'**
+  String get estBuilding;
+
+  /// No description provided for @estTower.
+  ///
+  /// In en, this message translates to:
+  /// **'Tower'**
+  String get estTower;
+
+  /// No description provided for @estEconomic.
+  ///
+  /// In en, this message translates to:
+  /// **'Economic'**
+  String get estEconomic;
+
+  /// No description provided for @estStandard.
+  ///
+  /// In en, this message translates to:
+  /// **'Standard'**
+  String get estStandard;
+
+  /// No description provided for @estLuxury.
+  ///
+  /// In en, this message translates to:
+  /// **'Luxury'**
+  String get estLuxury;
+
+  /// No description provided for @estBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Back'**
+  String get estBack;
+
+  /// No description provided for @estNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next'**
+  String get estNext;
+
+  /// No description provided for @estResultTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Estimated Cost'**
+  String get estResultTitle;
+
+  /// No description provided for @estResultNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Initial estimate, not final'**
+  String get estResultNote;
+
+  /// No description provided for @estWhatsappCta.
+  ///
+  /// In en, this message translates to:
+  /// **'Get an Accurate Quote via WhatsApp'**
+  String get estWhatsappCta;
+
+  /// No description provided for @estContactCta.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact Us'**
+  String get estContactCta;
+
+  /// No description provided for @estCurrency.
+  ///
+  /// In en, this message translates to:
+  /// **'SYP'**
+  String get estCurrency;
+
+  /// No description provided for @navHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get navHome;
+
+  /// No description provided for @aboutPageTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'About Us'**
+  String get aboutPageTitle;
+
+  /// No description provided for @aboutPageSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'The team and story behind every project we build'**
+  String get aboutPageSubtitle;
+
+  /// No description provided for @teamTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Our Team'**
+  String get teamTitle;
+
+  /// No description provided for @teamSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Engineers and technicians with real field experience'**
+  String get teamSubtitle;
+
+  /// No description provided for @member1Name.
+  ///
+  /// In en, this message translates to:
+  /// **'Engineer Name'**
+  String get member1Name;
+
+  /// No description provided for @member1Role.
+  ///
+  /// In en, this message translates to:
+  /// **'Senior Structural Engineer'**
+  String get member1Role;
+
+  /// No description provided for @member2Name.
+  ///
+  /// In en, this message translates to:
+  /// **'Engineer Name'**
+  String get member2Name;
+
+  /// No description provided for @member2Role.
+  ///
+  /// In en, this message translates to:
+  /// **'Architectural Engineer'**
+  String get member2Role;
+
+  /// No description provided for @member3Name.
+  ///
+  /// In en, this message translates to:
+  /// **'Supervisor Name'**
+  String get member3Name;
+
+  /// No description provided for @member3Role.
+  ///
+  /// In en, this message translates to:
+  /// **'Site Supervisor'**
+  String get member3Role;
+
+  /// No description provided for @memberPhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Photo'**
+  String get memberPhoto;
+
+  /// No description provided for @projectsPageTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Our Projects'**
+  String get projectsPageTitle;
+
+  /// No description provided for @projectsPageSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'From concept to handover — here\'s what we\'ve built and what we can build for you'**
+  String get projectsPageSubtitle;
+
+  /// No description provided for @completedProjectsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Completed Projects'**
+  String get completedProjectsTitle;
+
+  /// No description provided for @completedProjectsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Real examples of our delivered work'**
+  String get completedProjectsSubtitle;
+
+  /// No description provided for @potentialProjectsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Projects We Can Build'**
+  String get potentialProjectsTitle;
+
+  /// No description provided for @potentialProjectsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Concepts that show what\'s possible for your next project'**
+  String get potentialProjectsSubtitle;
+
+  /// No description provided for @projectCardPhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Project photo'**
+  String get projectCardPhoto;
+
+  /// No description provided for @proj1Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Palm Tower'**
+  String get proj1Title;
+
+  /// No description provided for @proj1Tag.
+  ///
+  /// In en, this message translates to:
+  /// **'Residential Tower'**
+  String get proj1Tag;
+
+  /// No description provided for @proj1Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'A 12-floor residential tower with full shared amenities.'**
+  String get proj1Desc;
+
+  /// No description provided for @proj2Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Rawda Villa'**
+  String get proj2Title;
+
+  /// No description provided for @proj2Tag.
+  ///
+  /// In en, this message translates to:
+  /// **'Villa'**
+  String get proj2Tag;
+
+  /// No description provided for @proj2Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'A private villa with modern design and spacious outdoor areas.'**
+  String get proj2Desc;
+
+  /// No description provided for @proj3Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Jasmine Building'**
+  String get proj3Title;
+
+  /// No description provided for @proj3Tag.
+  ///
+  /// In en, this message translates to:
+  /// **'Building'**
+  String get proj3Tag;
+
+  /// No description provided for @proj3Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'A 6-floor residential building with a stone facade.'**
+  String get proj3Desc;
+
+  /// No description provided for @proj4Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Proposed Commercial Complex'**
+  String get proj4Title;
+
+  /// No description provided for @proj4Tag.
+  ///
+  /// In en, this message translates to:
+  /// **'Commercial'**
+  String get proj4Tag;
+
+  /// No description provided for @proj4Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'A concept for a retail complex with flexible leasing spaces.'**
+  String get proj4Desc;
+
+  /// No description provided for @proj5Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Proposed Office Tower'**
+  String get proj5Title;
+
+  /// No description provided for @proj5Tag.
+  ///
+  /// In en, this message translates to:
+  /// **'Tower'**
+  String get proj5Tag;
+
+  /// No description provided for @proj5Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'A concept for an office tower with modern environmental standards.'**
+  String get proj5Desc;
+
+  /// No description provided for @rentalPageTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Equipment Rental'**
+  String get rentalPageTitle;
+
+  /// No description provided for @rentalPageSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Modern construction equipment, ready for your project'**
+  String get rentalPageSubtitle;
+
+  /// No description provided for @filterFuelType.
+  ///
+  /// In en, this message translates to:
+  /// **'Power Type'**
+  String get filterFuelType;
+
+  /// No description provided for @filterAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get filterAll;
+
+  /// No description provided for @filterElectric.
+  ///
+  /// In en, this message translates to:
+  /// **'Electric'**
+  String get filterElectric;
+
+  /// No description provided for @filterDiesel.
+  ///
+  /// In en, this message translates to:
+  /// **'Diesel'**
+  String get filterDiesel;
+
+  /// No description provided for @filterGasoline.
+  ///
+  /// In en, this message translates to:
+  /// **'Gasoline'**
+  String get filterGasoline;
+
+  /// No description provided for @filterSize.
+  ///
+  /// In en, this message translates to:
+  /// **'Size'**
+  String get filterSize;
+
+  /// No description provided for @filterPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Price (daily)'**
+  String get filterPrice;
+
+  /// No description provided for @perDay.
+  ///
+  /// In en, this message translates to:
+  /// **'/ day'**
+  String get perDay;
+
+  /// No description provided for @rentalNoResults.
+  ///
+  /// In en, this message translates to:
+  /// **'No equipment matches this filter'**
+  String get rentalNoResults;
+
+  /// No description provided for @rentalWhatsappCta.
+  ///
+  /// In en, this message translates to:
+  /// **'Inquire via WhatsApp'**
+  String get rentalWhatsappCta;
+
+  /// No description provided for @rentalItem1Name.
+  ///
+  /// In en, this message translates to:
+  /// **'20kW Generator'**
+  String get rentalItem1Name;
+
+  /// No description provided for @rentalItem1Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Silent diesel generator, suitable for mid-size construction sites.'**
+  String get rentalItem1Desc;
+
+  /// No description provided for @rentalItem2Name.
+  ///
+  /// In en, this message translates to:
+  /// **'Small Tower Crane'**
+  String get rentalItem2Name;
+
+  /// No description provided for @rentalItem2Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Electric crane for villas and low-rise buildings.'**
+  String get rentalItem2Desc;
+
+  /// No description provided for @rentalItem3Name.
+  ///
+  /// In en, this message translates to:
+  /// **'Concrete Mixer'**
+  String get rentalItem3Name;
+
+  /// No description provided for @rentalItem3Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Portable gasoline mixer, easy to move between sites.'**
+  String get rentalItem3Desc;
+
+  /// No description provided for @rentalItem4Name.
+  ///
+  /// In en, this message translates to:
+  /// **'Air Compressor'**
+  String get rentalItem4Name;
+
+  /// No description provided for @rentalItem4Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Electric compressor for finishing and painting work.'**
+  String get rentalItem4Desc;
+
+  /// No description provided for @salesPageTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Equipment Sales'**
+  String get salesPageTitle;
+
+  /// No description provided for @salesPageSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Construction equipment ready to own'**
+  String get salesPageSubtitle;
+
+  /// No description provided for @salesNoResults.
+  ///
+  /// In en, this message translates to:
+  /// **'No equipment matches this filter'**
+  String get salesNoResults;
+
+  /// No description provided for @salesWhatsappCta.
+  ///
+  /// In en, this message translates to:
+  /// **'Inquire via WhatsApp'**
+  String get salesWhatsappCta;
+
+  /// No description provided for @salesItem1Name.
+  ///
+  /// In en, this message translates to:
+  /// **'Industrial Concrete Mixer'**
+  String get salesItem1Name;
+
+  /// No description provided for @salesItem1Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Large diesel mixer, suitable for long-term projects.'**
+  String get salesItem1Desc;
+
+  /// No description provided for @salesItem2Name.
+  ///
+  /// In en, this message translates to:
+  /// **'50kW Generator'**
+  String get salesItem2Name;
+
+  /// No description provided for @salesItem2Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'High-capacity industrial diesel generator.'**
+  String get salesItem2Desc;
+
+  /// No description provided for @salesItem3Name.
+  ///
+  /// In en, this message translates to:
+  /// **'Electric Rebar Cutter'**
+  String get salesItem3Name;
+
+  /// No description provided for @salesItem3Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Precision cutter for reinforcement work.'**
+  String get salesItem3Desc;
+
+  /// No description provided for @salesItem4Name.
+  ///
+  /// In en, this message translates to:
+  /// **'Industrial Air Compressor'**
+  String get salesItem4Name;
+
+  /// No description provided for @salesItem4Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Portable gasoline compressor for workshops.'**
+  String get salesItem4Desc;
+
+  /// No description provided for @cartPageTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Shopping Cart'**
+  String get cartPageTitle;
+
+  /// No description provided for @cartEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Your cart is currently empty'**
+  String get cartEmpty;
+
+  /// No description provided for @cartAddToCart.
+  ///
+  /// In en, this message translates to:
+  /// **'Add to Cart'**
+  String get cartAddToCart;
+
+  /// No description provided for @cartTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'Total'**
+  String get cartTotal;
+
+  /// No description provided for @cartCheckoutWhatsapp.
+  ///
+  /// In en, this message translates to:
+  /// **'Checkout via WhatsApp'**
+  String get cartCheckoutWhatsapp;
+
+  /// No description provided for @cartContinueShopping.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue Shopping'**
+  String get cartContinueShopping;
+
+  /// No description provided for @filterPriceSale.
+  ///
+  /// In en, this message translates to:
+  /// **'Price'**
+  String get filterPriceSale;
+
+  /// No description provided for @projDetailLocation.
+  ///
+  /// In en, this message translates to:
+  /// **'Location'**
+  String get projDetailLocation;
+
+  /// No description provided for @projDetailArea.
+  ///
+  /// In en, this message translates to:
+  /// **'Area'**
+  String get projDetailArea;
+
+  /// No description provided for @projDetailFloors.
+  ///
+  /// In en, this message translates to:
+  /// **'Floors'**
+  String get projDetailFloors;
+
+  /// No description provided for @projDetailDuration.
+  ///
+  /// In en, this message translates to:
+  /// **'Duration'**
+  String get projDetailDuration;
+
+  /// No description provided for @projDetailBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to Projects'**
+  String get projDetailBack;
+
+  /// No description provided for @navLocation.
+  ///
+  /// In en, this message translates to:
+  /// **'Our Location'**
+  String get navLocation;
+
+  /// No description provided for @locationSectionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Our Location'**
+  String get locationSectionTitle;
+
+  /// No description provided for @locationSectionSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'We\'d be honored to welcome you at our office'**
+  String get locationSectionSubtitle;
+
+  /// No description provided for @locationWelcome.
+  ///
+  /// In en, this message translates to:
+  /// **'Our team is ready to meet you in person to discuss your project.'**
+  String get locationWelcome;
+
+  /// No description provided for @contactSentConfirmation.
+  ///
+  /// In en, this message translates to:
+  /// **'Your message has been sent. We\'ll contact you soon.'**
+  String get contactSentConfirmation;
 }
 
 class _AppLocalizationsDelegate

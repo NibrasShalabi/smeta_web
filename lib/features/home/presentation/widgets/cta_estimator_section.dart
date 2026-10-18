@@ -1,5 +1,5 @@
-// features/home/presentation/widgets/cta_estimator_section.dart
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import '../../../../core/theme/app_colors.dart';
 import '../../../../core/theme/app_text_styles.dart';
 import '../../../../core/localization/l10n_extension.dart';
@@ -23,7 +23,7 @@ class CtaEstimatorSection extends StatelessWidget {
         const SizedBox(height: 16),
         Text(l.ctaSubtitle, style: AppTextStyles.bodyAr.copyWith(fontSize: 14)),
         const SizedBox(height: 30),
-        AppButton.primary(label: l.ctaButton, onPressed: () {}), // TODO: context.go('/estimator')
+        AppButton.primary(label: l.ctaButton, onPressed: () => context.go('/estimator')),
       ]),
     );
   }

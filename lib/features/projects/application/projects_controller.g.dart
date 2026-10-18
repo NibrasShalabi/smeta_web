@@ -13,7 +13,7 @@ part of 'projects_controller.dart';
 final projectsControllerProvider = ProjectsControllerProvider._();
 
 final class ProjectsControllerProvider
-    extends $AsyncNotifierProvider<ProjectsController, Projects?> {
+    extends $NotifierProvider<ProjectsController, List<Project>> {
   ProjectsControllerProvider._()
     : super(
         from: null,
@@ -31,22 +31,30 @@ final class ProjectsControllerProvider
   @$internal
   @override
   ProjectsController create() => ProjectsController();
+
+  /// {@macro riverpod.override_with_value}
+  Override overrideWithValue(List<Project> value) {
+    return $ProviderOverride(
+      origin: this,
+      providerOverride: $SyncValueProvider<List<Project>>(value),
+    );
+  }
 }
 
 String _$projectsControllerHash() =>
-    r'03267036339d0926f8a59eefabf719925d7a31b4';
+    r'1140032a18c6ef88d3754fd394c506ff8953135a';
 
-abstract class _$ProjectsController extends $AsyncNotifier<Projects?> {
-  FutureOr<Projects?> build();
+abstract class _$ProjectsController extends $Notifier<List<Project>> {
+  List<Project> build();
   @$mustCallSuper
   @override
   WhenComplete runBuild() {
-    final ref = this.ref as $Ref<AsyncValue<Projects?>, Projects?>;
+    final ref = this.ref as $Ref<List<Project>, List<Project>>;
     final element =
         ref.element
             as $ClassProviderElement<
-              AnyNotifier<AsyncValue<Projects?>, Projects?>,
-              AsyncValue<Projects?>,
+              AnyNotifier<List<Project>, List<Project>>,
+              List<Project>,
               Object?,
               Object?
             >;

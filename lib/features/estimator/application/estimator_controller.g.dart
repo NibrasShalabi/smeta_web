@@ -13,7 +13,7 @@ part of 'estimator_controller.dart';
 final estimatorControllerProvider = EstimatorControllerProvider._();
 
 final class EstimatorControllerProvider
-    extends $AsyncNotifierProvider<EstimatorController, Estimator?> {
+    extends $NotifierProvider<EstimatorController, EstimatorState> {
   EstimatorControllerProvider._()
     : super(
         from: null,
@@ -31,22 +31,30 @@ final class EstimatorControllerProvider
   @$internal
   @override
   EstimatorController create() => EstimatorController();
+
+  /// {@macro riverpod.override_with_value}
+  Override overrideWithValue(EstimatorState value) {
+    return $ProviderOverride(
+      origin: this,
+      providerOverride: $SyncValueProvider<EstimatorState>(value),
+    );
+  }
 }
 
 String _$estimatorControllerHash() =>
-    r'0c9ef858eeb484e06bbddc50b44d30b0711e3f3f';
+    r'11d4c0bba1435f2fdb7cb402c30f43c8fc5272f5';
 
-abstract class _$EstimatorController extends $AsyncNotifier<Estimator?> {
-  FutureOr<Estimator?> build();
+abstract class _$EstimatorController extends $Notifier<EstimatorState> {
+  EstimatorState build();
   @$mustCallSuper
   @override
   WhenComplete runBuild() {
-    final ref = this.ref as $Ref<AsyncValue<Estimator?>, Estimator?>;
+    final ref = this.ref as $Ref<EstimatorState, EstimatorState>;
     final element =
         ref.element
             as $ClassProviderElement<
-              AnyNotifier<AsyncValue<Estimator?>, Estimator?>,
-              AsyncValue<Estimator?>,
+              AnyNotifier<EstimatorState, EstimatorState>,
+              EstimatorState,
               Object?,
               Object?
             >;

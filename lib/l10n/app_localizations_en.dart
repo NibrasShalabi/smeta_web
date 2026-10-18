@@ -312,4 +312,324 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get contactSubtitle =>
       'Whether you\'re looking for a consultation or project management — our team is ready.';
+
+  @override
+  String get estimatorTitle => 'Estimate Your Project';
+
+  @override
+  String get estStepType => 'Building Type';
+
+  @override
+  String get estStepFloors => 'Number of Floors';
+
+  @override
+  String get estStepArea => 'Area (sqm)';
+
+  @override
+  String get estStepFinish => 'Finish Level';
+
+  @override
+  String get estVilla => 'Villa';
+
+  @override
+  String get estBuilding => 'Building';
+
+  @override
+  String get estTower => 'Tower';
+
+  @override
+  String get estEconomic => 'Economic';
+
+  @override
+  String get estStandard => 'Standard';
+
+  @override
+  String get estLuxury => 'Luxury';
+
+  @override
+  String get estBack => 'Back';
+
+  @override
+  String get estNext => 'Next';
+
+  @override
+  String get estResultTitle => 'Estimated Cost';
+
+  @override
+  String get estResultNote => 'Initial estimate, not final';
+
+  @override
+  String get estWhatsappCta => 'Get an Accurate Quote via WhatsApp';
+
+  @override
+  String get estContactCta => 'Contact Us';
+
+  @override
+  String get estCurrency => 'SYP';
+
+  @override
+  String get navHome => 'Home';
+
+  @override
+  String get aboutPageTitle => 'About Us';
+
+  @override
+  String get aboutPageSubtitle =>
+      'The team and story behind every project we build';
+
+  @override
+  String get teamTitle => 'Our Team';
+
+  @override
+  String get teamSubtitle =>
+      'Engineers and technicians with real field experience';
+
+  @override
+  String get member1Name => 'Engineer Name';
+
+  @override
+  String get member1Role => 'Senior Structural Engineer';
+
+  @override
+  String get member2Name => 'Engineer Name';
+
+  @override
+  String get member2Role => 'Architectural Engineer';
+
+  @override
+  String get member3Name => 'Supervisor Name';
+
+  @override
+  String get member3Role => 'Site Supervisor';
+
+  @override
+  String get memberPhoto => 'Photo';
+
+  @override
+  String get projectsPageTitle => 'Our Projects';
+
+  @override
+  String get projectsPageSubtitle =>
+      'From concept to handover — here\'s what we\'ve built and what we can build for you';
+
+  @override
+  String get completedProjectsTitle => 'Completed Projects';
+
+  @override
+  String get completedProjectsSubtitle => 'Real examples of our delivered work';
+
+  @override
+  String get potentialProjectsTitle => 'Projects We Can Build';
+
+  @override
+  String get potentialProjectsSubtitle =>
+      'Concepts that show what\'s possible for your next project';
+
+  @override
+  String get projectCardPhoto => 'Project photo';
+
+  @override
+  String get proj1Title => 'Palm Tower';
+
+  @override
+  String get proj1Tag => 'Residential Tower';
+
+  @override
+  String get proj1Desc =>
+      'A 12-floor residential tower with full shared amenities.';
+
+  @override
+  String get proj2Title => 'Rawda Villa';
+
+  @override
+  String get proj2Tag => 'Villa';
+
+  @override
+  String get proj2Desc =>
+      'A private villa with modern design and spacious outdoor areas.';
+
+  @override
+  String get proj3Title => 'Jasmine Building';
+
+  @override
+  String get proj3Tag => 'Building';
+
+  @override
+  String get proj3Desc => 'A 6-floor residential building with a stone facade.';
+
+  @override
+  String get proj4Title => 'Proposed Commercial Complex';
+
+  @override
+  String get proj4Tag => 'Commercial';
+
+  @override
+  String get proj4Desc =>
+      'A concept for a retail complex with flexible leasing spaces.';
+
+  @override
+  String get proj5Title => 'Proposed Office Tower';
+
+  @override
+  String get proj5Tag => 'Tower';
+
+  @override
+  String get proj5Desc =>
+      'A concept for an office tower with modern environmental standards.';
+
+  @override
+  String get rentalPageTitle => 'Equipment Rental';
+
+  @override
+  String get rentalPageSubtitle =>
+      'Modern construction equipment, ready for your project';
+
+  @override
+  String get filterFuelType => 'Power Type';
+
+  @override
+  String get filterAll => 'All';
+
+  @override
+  String get filterElectric => 'Electric';
+
+  @override
+  String get filterDiesel => 'Diesel';
+
+  @override
+  String get filterGasoline => 'Gasoline';
+
+  @override
+  String get filterSize => 'Size';
+
+  @override
+  String get filterPrice => 'Price (daily)';
+
+  @override
+  String get perDay => '/ day';
+
+  @override
+  String get rentalNoResults => 'No equipment matches this filter';
+
+  @override
+  String get rentalWhatsappCta => 'Inquire via WhatsApp';
+
+  @override
+  String get rentalItem1Name => '20kW Generator';
+
+  @override
+  String get rentalItem1Desc =>
+      'Silent diesel generator, suitable for mid-size construction sites.';
+
+  @override
+  String get rentalItem2Name => 'Small Tower Crane';
+
+  @override
+  String get rentalItem2Desc =>
+      'Electric crane for villas and low-rise buildings.';
+
+  @override
+  String get rentalItem3Name => 'Concrete Mixer';
+
+  @override
+  String get rentalItem3Desc =>
+      'Portable gasoline mixer, easy to move between sites.';
+
+  @override
+  String get rentalItem4Name => 'Air Compressor';
+
+  @override
+  String get rentalItem4Desc =>
+      'Electric compressor for finishing and painting work.';
+
+  @override
+  String get salesPageTitle => 'Equipment Sales';
+
+  @override
+  String get salesPageSubtitle => 'Construction equipment ready to own';
+
+  @override
+  String get salesNoResults => 'No equipment matches this filter';
+
+  @override
+  String get salesWhatsappCta => 'Inquire via WhatsApp';
+
+  @override
+  String get salesItem1Name => 'Industrial Concrete Mixer';
+
+  @override
+  String get salesItem1Desc =>
+      'Large diesel mixer, suitable for long-term projects.';
+
+  @override
+  String get salesItem2Name => '50kW Generator';
+
+  @override
+  String get salesItem2Desc => 'High-capacity industrial diesel generator.';
+
+  @override
+  String get salesItem3Name => 'Electric Rebar Cutter';
+
+  @override
+  String get salesItem3Desc => 'Precision cutter for reinforcement work.';
+
+  @override
+  String get salesItem4Name => 'Industrial Air Compressor';
+
+  @override
+  String get salesItem4Desc => 'Portable gasoline compressor for workshops.';
+
+  @override
+  String get cartPageTitle => 'Shopping Cart';
+
+  @override
+  String get cartEmpty => 'Your cart is currently empty';
+
+  @override
+  String get cartAddToCart => 'Add to Cart';
+
+  @override
+  String get cartTotal => 'Total';
+
+  @override
+  String get cartCheckoutWhatsapp => 'Checkout via WhatsApp';
+
+  @override
+  String get cartContinueShopping => 'Continue Shopping';
+
+  @override
+  String get filterPriceSale => 'Price';
+
+  @override
+  String get projDetailLocation => 'Location';
+
+  @override
+  String get projDetailArea => 'Area';
+
+  @override
+  String get projDetailFloors => 'Floors';
+
+  @override
+  String get projDetailDuration => 'Duration';
+
+  @override
+  String get projDetailBack => 'Back to Projects';
+
+  @override
+  String get navLocation => 'Our Location';
+
+  @override
+  String get locationSectionTitle => 'Our Location';
+
+  @override
+  String get locationSectionSubtitle =>
+      'We\'d be honored to welcome you at our office';
+
+  @override
+  String get locationWelcome =>
+      'Our team is ready to meet you in person to discuss your project.';
+
+  @override
+  String get contactSentConfirmation =>
+      'Your message has been sent. We\'ll contact you soon.';
 }

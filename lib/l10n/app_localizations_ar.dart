@@ -63,7 +63,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get statsSatisfaction => 'رضا العملاء';
 
   @override
-  String get aboutTitle => 'الوليد للمقاولات';
+  String get aboutTitle => 'سميطة للمقاولات';
 
   @override
   String get aboutParagraph1 =>
@@ -309,4 +309,313 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get contactSubtitle =>
       'سواء كنت تبحث عن استشارة أو إدارة مشروع — فريقنا جاهز.';
+
+  @override
+  String get estimatorTitle => 'احسب تكلفة مشروعك';
+
+  @override
+  String get estStepType => 'نوع المبنى';
+
+  @override
+  String get estStepFloors => 'عدد الطوابق';
+
+  @override
+  String get estStepArea => 'المساحة (م²)';
+
+  @override
+  String get estStepFinish => 'مستوى التشطيب';
+
+  @override
+  String get estVilla => 'فيلا';
+
+  @override
+  String get estBuilding => 'عمارة';
+
+  @override
+  String get estTower => 'برج';
+
+  @override
+  String get estEconomic => 'اقتصادي';
+
+  @override
+  String get estStandard => 'متوسط';
+
+  @override
+  String get estLuxury => 'فاخر';
+
+  @override
+  String get estBack => 'السابق';
+
+  @override
+  String get estNext => 'التالي';
+
+  @override
+  String get estResultTitle => 'التكلفة التقديرية';
+
+  @override
+  String get estResultNote => 'سعر تقديري أولي، غير نهائي';
+
+  @override
+  String get estWhatsappCta => 'احصل على عرض سعر دقيق عبر واتساب';
+
+  @override
+  String get estContactCta => 'تواصل معنا للاستفسار';
+
+  @override
+  String get estCurrency => 'ل.س';
+
+  @override
+  String get navHome => 'الرئيسية';
+
+  @override
+  String get aboutPageTitle => 'من نحن';
+
+  @override
+  String get aboutPageSubtitle => 'الفريق والقصة وراء كل مشروع ننفذه';
+
+  @override
+  String get teamTitle => 'فريق العمل';
+
+  @override
+  String get teamSubtitle => 'مهندسون وفنيون بخبرة ميدانية حقيقية';
+
+  @override
+  String get member1Name => 'اسم المهندس';
+
+  @override
+  String get member1Role => 'مهندس إنشائي أول';
+
+  @override
+  String get member2Name => 'اسم المهندس';
+
+  @override
+  String get member2Role => 'مهندس معماري';
+
+  @override
+  String get member3Name => 'اسم المشرف';
+
+  @override
+  String get member3Role => 'مشرف تنفيذ';
+
+  @override
+  String get memberPhoto => 'صورة';
+
+  @override
+  String get projectsPageTitle => 'مشاريعنا';
+
+  @override
+  String get projectsPageSubtitle =>
+      'من الفكرة إلى التسليم، إليك بعض ما أنجزناه وما يمكننا تنفيذه';
+
+  @override
+  String get completedProjectsTitle => 'مشاريع منفذة';
+
+  @override
+  String get completedProjectsSubtitle => 'نماذج فعلية من أعمالنا المسلّمة';
+
+  @override
+  String get potentialProjectsTitle => 'مشاريع يمكننا تنفيذها';
+
+  @override
+  String get potentialProjectsSubtitle =>
+      'أفكار ونماذج توضح إمكانياتنا لمشروعك القادم';
+
+  @override
+  String get projectCardPhoto => 'صورة المشروع';
+
+  @override
+  String get proj1Title => 'برج النخيل';
+
+  @override
+  String get proj1Tag => 'برج سكني';
+
+  @override
+  String get proj1Desc => 'برج سكني من 12 طابق بمرافق مشتركة كاملة.';
+
+  @override
+  String get proj2Title => 'فيلا الروضة';
+
+  @override
+  String get proj2Tag => 'فيلا';
+
+  @override
+  String get proj2Desc => 'فيلا خاصة بتصميم عصري ومساحات خارجية واسعة.';
+
+  @override
+  String get proj3Title => 'عمارة الياسمين';
+
+  @override
+  String get proj3Tag => 'عمارة';
+
+  @override
+  String get proj3Desc => 'عمارة سكنية من 6 طوابق بواجهة حجرية.';
+
+  @override
+  String get proj4Title => 'مجمع تجاري مقترح';
+
+  @override
+  String get proj4Tag => 'تجاري';
+
+  @override
+  String get proj4Desc => 'نموذج لمجمع محلات بمساحات تأجير مرنة.';
+
+  @override
+  String get proj5Title => 'برج مكاتب مقترح';
+
+  @override
+  String get proj5Tag => 'برج';
+
+  @override
+  String get proj5Desc => 'نموذج لبرج إداري بمعايير بيئية حديثة.';
+
+  @override
+  String get rentalPageTitle => 'تأجير المعدات';
+
+  @override
+  String get rentalPageSubtitle => 'معدات إنشائية حديثة، جاهزة لمشروعك';
+
+  @override
+  String get filterFuelType => 'نوع الطاقة';
+
+  @override
+  String get filterAll => 'الكل';
+
+  @override
+  String get filterElectric => 'كهربائي';
+
+  @override
+  String get filterDiesel => 'ديزل';
+
+  @override
+  String get filterGasoline => 'بنزين';
+
+  @override
+  String get filterSize => 'الحجم';
+
+  @override
+  String get filterPrice => 'السعر (يومي)';
+
+  @override
+  String get perDay => '/ يوم';
+
+  @override
+  String get rentalNoResults => 'ما في معدات مطابقة لهاد الفلتر';
+
+  @override
+  String get rentalWhatsappCta => 'استفسار عبر واتساب';
+
+  @override
+  String get rentalItem1Name => 'مولد كهرباء 20 كيلو';
+
+  @override
+  String get rentalItem1Desc => 'مولد ديزل صامت، مناسب لمواقع البناء المتوسطة.';
+
+  @override
+  String get rentalItem2Name => 'رافعة برجية صغيرة';
+
+  @override
+  String get rentalItem2Desc =>
+      'رافعة كهربائية لمشاريع الفلل والعمائر المنخفضة.';
+
+  @override
+  String get rentalItem3Name => 'خلاطة إسمنت';
+
+  @override
+  String get rentalItem3Desc => 'خلاطة بنزين متنقلة، سهلة النقل بين المواقع.';
+
+  @override
+  String get rentalItem4Name => 'ضاغطة هواء';
+
+  @override
+  String get rentalItem4Desc => 'ضاغطة كهربائية لأعمال التشطيب والدهان.';
+
+  @override
+  String get salesPageTitle => 'بيع المعدات';
+
+  @override
+  String get salesPageSubtitle => 'معدات إنشائية جاهزة للتملك';
+
+  @override
+  String get salesNoResults => 'ما في معدات مطابقة لهاد الفلتر';
+
+  @override
+  String get salesWhatsappCta => 'استفسار عبر واتساب';
+
+  @override
+  String get salesItem1Name => 'خلاطة إسمنت صناعية';
+
+  @override
+  String get salesItem1Desc => 'خلاطة ديزل كبيرة، مناسبة لمشاريع طويلة المدى.';
+
+  @override
+  String get salesItem2Name => 'مولد كهرباء 50 كيلو';
+
+  @override
+  String get salesItem2Desc => 'مولد ديزل صناعي بسعة عالية.';
+
+  @override
+  String get salesItem3Name => 'قاطعة حديد كهربائية';
+
+  @override
+  String get salesItem3Desc => 'قاطعة دقيقة لأعمال التسليح.';
+
+  @override
+  String get salesItem4Name => 'ضاغطة هواء صناعية';
+
+  @override
+  String get salesItem4Desc => 'ضاغطة بنزين متنقلة لورش العمل.';
+
+  @override
+  String get cartPageTitle => 'سلة المشتريات';
+
+  @override
+  String get cartEmpty => 'السلة فارغة حالياً';
+
+  @override
+  String get cartAddToCart => 'أضف للسلة';
+
+  @override
+  String get cartTotal => 'الإجمالي';
+
+  @override
+  String get cartCheckoutWhatsapp => 'إتمام الطلب عبر واتساب';
+
+  @override
+  String get cartContinueShopping => 'متابعة التسوق';
+
+  @override
+  String get filterPriceSale => 'السعر';
+
+  @override
+  String get projDetailLocation => 'الموقع';
+
+  @override
+  String get projDetailArea => 'المساحة';
+
+  @override
+  String get projDetailFloors => 'عدد الطوابق';
+
+  @override
+  String get projDetailDuration => 'مدة التنفيذ';
+
+  @override
+  String get projDetailBack => 'رجوع للمشاريع';
+
+  @override
+  String get navLocation => 'موقعنا';
+
+  @override
+  String get locationSectionTitle => 'موقعنا';
+
+  @override
+  String get locationSectionSubtitle =>
+      'نتشرف بزيارتكم واستقبالكم في مقر الشركة';
+
+  @override
+  String get locationWelcome =>
+      'فريقنا بانتظاركم لتقديم الاستشارة ومناقشة تفاصيل مشروعكم وجهاً لوجه.';
+
+  @override
+  String get contactSentConfirmation =>
+      'تم إرسال رسالتك بنجاح، سنتواصل معك قريباً.';
 }

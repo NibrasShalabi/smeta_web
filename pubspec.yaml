@@ -46,6 +46,8 @@ dependencies:
   google_fonts: ^8.2.1
   url_launcher: ^6.3.2
   visibility_detector: ^0.4.0+2
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
 
 
 dev_dependencies:
