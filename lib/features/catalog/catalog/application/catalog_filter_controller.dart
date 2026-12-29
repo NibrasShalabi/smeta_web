@@ -18,11 +18,10 @@ class CatalogFilterState {
       CatalogFilterState(values: values ?? this.values, query: query ?? this.query, sort: sort ?? this.sort);
 }
 
-/// فلتر مستقل لكل نوع (تأجير / بيع).
 @riverpod
 class CatalogFilterController extends _$CatalogFilterController {
   @override
-  CatalogFilterState build(ProductType type) => const CatalogFilterState();
+  CatalogFilterState build() => const CatalogFilterState();
 
   void setValue(String categoryId, String? value) {
     final updated = {...state.values};
@@ -35,16 +34,15 @@ class CatalogFilterController extends _$CatalogFilterController {
   void reset() => state = CatalogFilterState(sort: state.sort);
 }
 
-/// منتجات النوع بعد الفلترة والبحث والترتيب.
+/// المنتجات بعد الفلترة والبحث والترتيب.
 @riverpod
-List<Product> filteredProducts(Ref ref, ProductType type) {
-  final f = ref.watch(catalogFilterControllerProvider(type));
+List<Product> filteredProducts(Ref ref) {
+  final f = ref.watch(catalogFilterControllerProvider);
   final all = ref.watch(productsControllerProvider);
   final q = f.query.toLowerCase();
   final list = [
     for (final (i, p) in all.indexed)
-      if (p.type == type &&
-          f.values.entries.every((e) => p.filterValues[e.key] == e.value) &&
+      if (f.values.entries.every((e) => p.filterValues[e.key] == e.value) &&
           (q.isEmpty || p.name.toLowerCase().contains(q) || p.description.toLowerCase().contains(q)))
         (i, p),
   ];

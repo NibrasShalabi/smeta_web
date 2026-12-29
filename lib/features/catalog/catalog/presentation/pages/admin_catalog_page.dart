@@ -44,7 +44,6 @@ class _ProductsTab extends ConsumerWidget {
     final name = TextEditingController(text: existing?.name);
     final desc = TextEditingController(text: existing?.description);
     final price = TextEditingController(text: existing?.price.toString());
-    ProductType type = existing?.type ?? ProductType.rental;
     final categories = ref.read(filterCategoriesControllerProvider);
     final selected = <String, String?>{for (final c in categories) c.id: existing?.filterValues[c.id]};
 
@@ -58,12 +57,6 @@ class _ProductsTab extends ConsumerWidget {
         const SizedBox(height: 12),
         AdminTextField(label: 'السعر', controller: price, keyboardType: TextInputType.number),
         const SizedBox(height: 12),
-        DropdownButtonFormField<ProductType>(
-          initialValue: type, dropdownColor: AppColors.navySurface,
-          decoration: const InputDecoration(labelText: 'النوع'),
-          items: const [DropdownMenuItem(value: ProductType.rental, child: Text('تأجير')), DropdownMenuItem(value: ProductType.sale, child: Text('بيع'))],
-          onChanged: (v) => setState(() => type = v!),
-        ),
         for (final c in categories) ...[
           const SizedBox(height: 12),
           DropdownButtonFormField<String?>(
@@ -81,7 +74,7 @@ class _ProductsTab extends ConsumerWidget {
           final product = Product(
             id: existing?.id ?? DateTime.now().millisecondsSinceEpoch.toString(),
             name: name.text.trim(), description: desc.text.trim(),
-            price: double.tryParse(price.text) ?? 0, type: type, filterValues: filterValues,
+            price: double.tryParse(price.text) ?? 0, filterValues: filterValues,
           );
           existing == null ? ref.read(productsControllerProvider.notifier).add(product) : ref.read(productsControllerProvider.notifier).update(product);
           Navigator.pop(ctx);
@@ -104,7 +97,7 @@ class _ProductsTab extends ConsumerWidget {
             child: Row(children: [
               Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(p.name, style: AppTextStyles.bodyAr.copyWith(color: AppColors.textPrimary, fontWeight: FontWeight.bold)),
-                Text('#${p.id} · ${p.type == ProductType.rental ? "تأجير" : "بيع"} · ${p.price.round()}', style: AppTextStyles.bodyAr.copyWith(fontSize: 12, color: AppColors.textSecondary)),
+                Text('#${p.id} · \$${p.price.round()}', style: AppTextStyles.bodyAr.copyWith(fontSize: 12, color: AppColors.textSecondary)),
               ])),
               IconButton(icon: const Icon(Icons.edit, color: AppColors.gold, size: 20), onPressed: () => _openForm(context, ref, existing: p)),
               IconButton(icon: const Icon(Icons.delete_outline, color: AppColors.error, size: 20), onPressed: () => ref.read(productsControllerProvider.notifier).remove(p.id)),

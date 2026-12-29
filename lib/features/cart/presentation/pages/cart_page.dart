@@ -42,7 +42,7 @@ class CartPage extends ConsumerWidget {
                           const SizedBox(height: 20),
                           AppButton.secondary(
                             label: l.cartContinueShopping,
-                            onPressed: () => context.go('/rental'),
+                            onPressed: () => context.go('/sales'),
                           ),
                         ],
                       )
@@ -76,7 +76,7 @@ class CartPage extends ConsumerWidget {
                               label: l.cartCheckoutWhatsapp,
                               onPressed: () {
                                 final lines = entries
-                                    .map((e) => '• ${e.name} × ${e.quantity}${e.priceUnit.isEmpty ? '' : ' × ${e.days} ${l.cartDays}'} = ${usd.format(e.lineTotal)}')
+                                    .map((e) => '• ${e.name} × ${e.quantity} = ${usd.format(e.lineTotal)}')
                                     .followedBy(['${l.cartTotal}: ${usd.format(controller.total)}'])
                                     .join('\n');
                                 launchUrl(

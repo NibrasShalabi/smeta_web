@@ -19,7 +19,6 @@ class AppNavDrawer extends ConsumerWidget {
         context.go('/');
       }),
       (l10n.navProjects, () => context.go('/projects')),
-      (l10n.navRental, () => context.go('/rental')),
       (l10n.navSales, () => context.go('/sales')),
       (l10n.navEstimator, () {
         ref.read(scrollToHomeSectionProvider.notifier).request(HomeSection.estimator);

@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../../../core/localization/l10n_extension.dart';
 import '../../../../core/theme/app_colors.dart';
 import '../../../../core/theme/app_text_styles.dart';
 import '../../../../core/utils/money.dart';
@@ -13,9 +12,7 @@ class CartItemTile extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final l = context.l10n;
     final controller = ref.read(cartControllerProvider.notifier);
-    final isRental = entry.priceUnit.isNotEmpty;
     return Container(
       padding: const EdgeInsets.all(16),
       margin: const EdgeInsets.only(bottom: 12),
@@ -25,10 +22,7 @@ class CartItemTile extends ConsumerWidget {
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(entry.name, style: AppTextStyles.bodyAr.copyWith(color: AppColors.textPrimary, fontWeight: FontWeight.bold)),
             const SizedBox(height: 4),
-            Text(
-              '${usd.format(entry.price)} ${entry.priceUnit}${isRental ? ' · ${entry.days} ${l.cartDays}' : ''}',
-              style: AppTextStyles.bodyAr.copyWith(fontSize: 12.5),
-            ),
+            Text(usd.format(entry.price), style: AppTextStyles.bodyAr.copyWith(fontSize: 12.5)),
             const SizedBox(height: 2),
             Text(usd.format(entry.lineTotal), textDirection: TextDirection.ltr, style: AppTextStyles.bodyAr.copyWith(color: AppColors.gold, fontWeight: FontWeight.bold)),
           ]),

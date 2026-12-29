@@ -7,19 +7,17 @@ import '../../../../../core/theme/app_text_styles.dart';
 import '../../../../../core/widgets/filter_pill.dart';
 import '../../application/catalog_filter_controller.dart';
 import '../../application/filter_categories_controller.dart';
-import '../../domain/product.dart';
 
 /// بحث + ترتيب + عدد النتائج + فلاتر كـ chips.
 class CatalogToolbar extends ConsumerWidget {
-  final ProductType type;
   final int count;
-  const CatalogToolbar({super.key, required this.type, required this.count});
+  const CatalogToolbar({super.key, required this.count});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l = context.l10n;
-    final filter = ref.watch(catalogFilterControllerProvider(type));
-    final c = ref.read(catalogFilterControllerProvider(type).notifier);
+    final filter = ref.watch(catalogFilterControllerProvider);
+    final c = ref.read(catalogFilterControllerProvider.notifier);
     final categories = ref.watch(filterCategoriesControllerProvider);
     final border = OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: const BorderSide(color: AppColors.border));
 

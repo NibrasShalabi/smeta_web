@@ -24,7 +24,6 @@ class ServicesCatalog {
           ServiceSubItem(title: l.svcCuttingTitle, description: l.svcCuttingDesc, image: AppImages.svcConcreteCutting),
         ]),
         ServiceItem(title: l.svcEquipTitle, subItems: [
-          ServiceSubItem(title: l.svcRentTitle, description: l.svcRentDesc, image: AppImages.svcEquipment),
           ServiceSubItem(title: l.svcSaleTitle, description: l.svcSaleDesc, image: AppImages.svcEquipment),
         ]),
       ];

@@ -20,7 +20,6 @@ class AppNavLinks extends ConsumerWidget {
       }),
       (l.navProjects, () => context.go('/projects')),
 
-      (l.navRental, () => context.go('/rental')),
       (l.navSales, () => context.go('/sales')),
       (l.navEstimator, () {
         ref.read(scrollToHomeSectionProvider.notifier).request(HomeSection.estimator);

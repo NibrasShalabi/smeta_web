@@ -45,10 +45,7 @@ class _ProductCardState extends ConsumerState<ProductCard> {
           child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
             AspectRatio(
               aspectRatio: 4 / 3,
-              child: Stack(fit: StackFit.expand, children: [
-                AnimatedScale(scale: _hover ? 1.05 : 1, duration: const Duration(milliseconds: 400), child: ProductImage(product: p)),
-                PositionedDirectional(top: 12, start: 12, child: AppBadge(l.typeBadge(p.type), filled: true)),
-              ]),
+              child: AnimatedScale(scale: _hover ? 1.05 : 1, duration: const Duration(milliseconds: 400), child: ProductImage(product: p)),
             ),
             Padding(
               padding: const EdgeInsets.all(18),
@@ -63,16 +60,13 @@ class _ProductCardState extends ConsumerState<ProductCard> {
                 const SizedBox(height: 16),
                 Row(children: [
                   Expanded(
-                    child: Text.rich(TextSpan(children: [
-                      TextSpan(text: usd.format(p.price), style: AppTextStyles.headlineAr.copyWith(fontSize: 22, color: AppColors.gold)),
-                      TextSpan(text: ' ${l.unit(p.type)}', style: AppTextStyles.bodyAr.copyWith(fontSize: 12.5)),
-                    ])),
+                    child: Text(usd.format(p.price), style: AppTextStyles.headlineAr.copyWith(fontSize: 22, color: AppColors.gold)),
                   ),
                   IconButton.filled(
                     tooltip: l.cartAddToCart,
                     style: IconButton.styleFrom(backgroundColor: AppColors.gold, foregroundColor: AppColors.navy, shape: const RoundedRectangleBorder()),
                     onPressed: () {
-                      ref.read(cartControllerProvider.notifier).add(CartEntry(name: p.name, price: p.price, priceUnit: l.unit(p.type), quantity: 1));
+                      ref.read(cartControllerProvider.notifier).add(CartEntry(productId: p.id, name: p.name, price: p.price, quantity: 1));
                       ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(l.cartAdded)));
                     },
                     icon: const Icon(Icons.add_shopping_cart_rounded, size: 19),

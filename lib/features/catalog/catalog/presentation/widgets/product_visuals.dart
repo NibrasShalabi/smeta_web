@@ -7,13 +7,7 @@ import '../../../../../core/constants/app_images.dart';
 import '../../../../../core/localization/l10n_extension.dart';
 import '../../../../../core/theme/app_colors.dart';
 import '../../../../../core/widgets/fallback_image.dart';
-import '../../../../../l10n/app_localizations.dart';
 import '../../domain/product.dart';
-
-extension ProductLabels on AppLocalizations {
-  String typeBadge(ProductType t) => t == ProductType.rental ? catalogRentBadge : catalogSaleBadge;
-  String unit(ProductType t) => t == ProductType.rental ? perDay : '';
-}
 
 /// صورة المنتج: من Cloudinary إذا موجودة، وإلا صورة المعدات الافتراضية.
 class ProductImage extends StatelessWidget {
@@ -31,7 +25,7 @@ class InquiryButton extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) => Tooltip(
-        message: context.l10n.rentalWhatsappCta,
+        message: context.l10n.catalogWhatsappCta,
         child: OutlinedButton(
           style: OutlinedButton.styleFrom(
             foregroundColor: AppColors.gold,

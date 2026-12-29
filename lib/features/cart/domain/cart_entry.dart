@@ -1,16 +1,14 @@
 class CartEntry {
+  final String productId;
   final String name;
   final double price;
-  final String priceUnit; // فاضي للبيع، "/ يوم" للتأجير
   final int quantity;
-  final int days; // للتأجير بس، 1 للبيع
 
-  const CartEntry({required this.name, required this.price, required this.priceUnit, required this.quantity, this.days = 1});
+  const CartEntry({required this.productId, required this.name, required this.price, required this.quantity});
 
-  /// نفس المنتج بعدد أيام مختلف = سطر منفصل.
-  String get key => '$name|$days';
-  double get lineTotal => price * quantity * days;
+  String get key => productId;
+  double get lineTotal => price * quantity;
 
   CartEntry copyWith({int? quantity}) =>
-      CartEntry(name: name, price: price, priceUnit: priceUnit, quantity: quantity ?? this.quantity, days: days);
+      CartEntry(productId: productId, name: name, price: price, quantity: quantity ?? this.quantity);
 }

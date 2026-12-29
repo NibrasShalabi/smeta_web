@@ -11,28 +11,25 @@ import '../../../../../core/widgets/app_footer.dart';
 import '../../../../../core/widgets/app_scaffold.dart';
 import '../../../../../core/widgets/image_hero.dart';
 import '../../application/catalog_filter_controller.dart';
-import '../../domain/product.dart';
 import '../widgets/catalog_toolbar.dart';
 import '../widgets/product_card.dart';
 
-/// صفحة كتالوج مشتركة للتأجير والبيع.
+/// صفحة كتالوج المعدات للبيع.
 class CatalogPage extends ConsumerWidget {
-  final ProductType type;
-  const CatalogPage({super.key, required this.type});
+  const CatalogPage({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l = context.l10n;
-    final items = ref.watch(filteredProductsProvider(type));
-    final rental = type == ProductType.rental;
+    final items = ref.watch(filteredProductsProvider);
 
     return AppScaffold(
       body: SingleChildScrollView(
         child: Column(children: [
           ImageHero(
             image: AppImages.svcEquipment,
-            title: rental ? l.rentalPageTitle : l.salesPageTitle,
-            subtitle: rental ? l.rentalPageSubtitle : l.salesPageSubtitle,
+            title: l.salesPageTitle,
+            subtitle: l.salesPageSubtitle,
           ),
           Center(
             child: ConstrainedBox(
@@ -40,10 +37,10 @@ class CatalogPage extends ConsumerWidget {
               child: Padding(
                 padding: const EdgeInsets.fromLTRB(24, 40, 24, 70),
                 child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                  CatalogToolbar(type: type, count: items.length),
+                  CatalogToolbar(count: items.length),
                   const SizedBox(height: 24),
                   if (items.isEmpty)
-                    _EmptyState(onReset: ref.read(catalogFilterControllerProvider(type).notifier).reset)
+                    _EmptyState(onReset: ref.read(catalogFilterControllerProvider.notifier).reset)
                   else
                     LayoutBuilder(builder: (_, c) {
                       final cols = AppBreakpoints.isMobile(c.maxWidth) ? 1 : AppBreakpoints.isTablet(c.maxWidth) ? 2 : 3;
@@ -71,7 +68,7 @@ class _EmptyState extends StatelessWidget {
         child: Column(children: [
           const Icon(Icons.search_off_rounded, size: 52, color: AppColors.gold),
           const SizedBox(height: 16),
-          Text(context.l10n.rentalNoResults, style: AppTextStyles.bodyAr.copyWith(fontSize: 15, color: AppColors.textPrimary)),
+          Text(context.l10n.catalogNoResults, style: AppTextStyles.bodyAr.copyWith(fontSize: 15, color: AppColors.textPrimary)),
           const SizedBox(height: 20),
           AppButton.secondary(label: context.l10n.catalogClearFilters, onPressed: onReset),
         ]),

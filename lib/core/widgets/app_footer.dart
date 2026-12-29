@@ -45,7 +45,7 @@ class AppFooter extends StatelessWidget {
               ]),
             ])),
             _col(l.footerCompanyHeader, [l.navAbout, l.navProjects, l.navContact]),
-            _col(l.footerEquipmentHeader, [l.navRental, l.navSales]),
+            _col(l.footerEquipmentHeader, [l.navSales]),
           ]),
           const Divider(color: AppColors.border, height: 60),
           Text(l.copyrightText, style: AppTextStyles.bodyAr.copyWith(fontSize: 12)),
