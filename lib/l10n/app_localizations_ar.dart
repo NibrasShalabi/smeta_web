@@ -119,7 +119,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get processTitle => 'كيف نعمل';
 
   @override
-  String get processSubtitle => 'أربع مراحل من الاستشارة حتى التسليم.';
+  String get processSubtitle => 'ست مراحل من الاستشارة حتى التسليم.';
 
   @override
   String get step1Title => 'الاستشارة';
@@ -128,82 +128,134 @@ class AppLocalizationsAr extends AppLocalizations {
   String get step1Desc => 'نسمع فكرة مشروعك ونحدد المتطلبات والميزانية.';
 
   @override
-  String get step2Title => 'التصميم';
+  String get step2Title => 'الدراسة';
 
   @override
-  String get step2Desc => 'مخططات هندسية معتمدة ودراسة إنشائية كاملة.';
+  String get step2Desc => 'دراسة الموقع والتربة والجدوى والتكلفة التقديرية.';
 
   @override
-  String get step3Title => 'التنفيذ';
+  String get step3Title => 'التصميم';
 
   @override
-  String get step3Desc => 'بناء فعلي بمتابعة يومية من فريق الإشراف.';
+  String get step3Desc => 'مخططات معمارية وإنشائية معتمدة ودراسة كاملة.';
 
   @override
-  String get step4Title => 'التسليم';
+  String get step4Title => 'الإشراف';
 
   @override
-  String get step4Desc => 'تسليم نهائي مع ضمان ومتابعة فنية.';
+  String get step4Desc => 'إشراف هندسي يومي على الجودة والجدول الزمني.';
+
+  @override
+  String get step5Title => 'التنفيذ';
+
+  @override
+  String get step5Desc => 'بناء فعلي بفريقنا ومعداتنا وفق المخططات المعتمدة.';
+
+  @override
+  String get step6Title => 'التسليم';
+
+  @override
+  String get step6Desc => 'تسليم نهائي مع ضمان ومتابعة فنية.';
 
   @override
   String get servicesTitle => 'خدماتنا';
 
   @override
-  String get servicesSubtitle => 'من الإنشاء حتى تجهيز الموقع بالمعدات.';
+  String get servicesSubtitle =>
+      'من الإنشاء والترميم حتى الإكساء وتجهيز الموقع بالمعدات.';
 
   @override
-  String get service1Title => 'بناء الفلل';
+  String get servicesPrev => 'السابق';
 
   @override
-  String get service1Desc => 'تنفيذ فلل سكنية بمعايير هندسية عالية.';
+  String get servicesNext => 'التالي';
 
   @override
-  String get service1Photo => 'صورة فيلا منفذة';
+  String get svcBuildTitle => 'البناء';
 
   @override
-  String get service2Title => 'العمائر والأبراج';
+  String get svcVillasTitle => 'الفلل';
 
   @override
-  String get service2Desc => 'مشاريع متعددة الطوابق من الحفر حتى التسليم.';
+  String get svcVillasDesc =>
+      'فلل سكنية فاخرة بتصاميم عصرية ومعايير هندسية عالية.';
 
   @override
-  String get service2Photo => 'صورة برج/عمارة';
+  String get svcBuildingsTitle => 'العمائر';
 
   @override
-  String get service3Title => 'تأجير وبيع المعدات';
+  String get svcBuildingsDesc =>
+      'أبنية سكنية وتجارية متعددة الطوابق من الحفر حتى التسليم.';
 
   @override
-  String get service3Desc => 'مولدات ورافعات كهربائية وديزل وبنزين.';
+  String get svcTowersTitle => 'الأبراج';
 
   @override
-  String get service3Photo => 'صورة معدات';
+  String get svcTowersDesc =>
+      'أبراج عالية بأنظمة إنشائية متقدمة وإدارة مشاريع متكاملة.';
+
+  @override
+  String get svcRestoreTitle => 'التدعيم والترميم';
+
+  @override
+  String get svcReinforceTitle => 'التدعيم الإنشائي';
+
+  @override
+  String get svcReinforceDesc =>
+      'تقوية الأعمدة والجوائز والأساسات بالقمصان المعدنية وألياف الكربون.';
+
+  @override
+  String get svcRenovateTitle => 'الترميم';
+
+  @override
+  String get svcRenovateDesc =>
+      'إعادة تأهيل المباني القديمة ومعالجة التشققات والرطوبة.';
+
+  @override
+  String get svcFinishTitle => 'الإكساء';
+
+  @override
+  String get svcFinishInTitle => 'الإكساء الداخلي';
+
+  @override
+  String get svcFinishInDesc =>
+      'أرضيات وجدران وأسقف جبسية وإنارة وتجهيزات بلمسات فاخرة.';
+
+  @override
+  String get svcFinishOutTitle => 'الإكساء الخارجي';
+
+  @override
+  String get svcFinishOutDesc => 'واجهات حجرية وتكسيات حديثة وعزل حراري ومائي.';
+
+  @override
+  String get svcCuttingTitle => 'قص الخرسانة';
+
+  @override
+  String get svcCuttingDesc =>
+      'قص دقيق للجدران والبلاطات الخرسانية وفتح الأبواب والشبابيك وفتحات التمديدات بدون تكسير.';
+
+  @override
+  String get svcEquipTitle => 'المعدات';
+
+  @override
+  String get svcRentTitle => 'التأجير';
+
+  @override
+  String get svcRentDesc =>
+      'مولدات ورافعات ومعدات إنشائية للتأجير اليومي والشهري.';
+
+  @override
+  String get svcSaleTitle => 'البيع';
+
+  @override
+  String get svcSaleDesc =>
+      'معدات كهربائية وديزل وبنزين جديدة ومستعملة بحالة ممتازة.';
 
   @override
   String get projectsTitle => 'مشاريع منفذة';
 
   @override
   String get projectsSubtitle => 'نماذج من أعمالنا السابقة.';
-
-  @override
-  String get project1Tag => 'برج سكني';
-
-  @override
-  String get project1Title => 'برج النخيل — دمشق';
-
-  @override
-  String get project2Tag => 'فيلا';
-
-  @override
-  String get project2Title => 'فيلا الروضة';
-
-  @override
-  String get project3Tag => 'عمارة';
-
-  @override
-  String get project3Title => 'عمارة الياسمين';
-
-  @override
-  String get projectPhoto => 'صورة المشروع';
 
   @override
   String get partnersTitle => 'شركاؤنا';
@@ -253,6 +305,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get contactFormSubmit => 'إرسال الرسالة';
+
+  @override
+  String get contactDirect => 'تواصل مباشر';
 
   @override
   String get contactAddressLabel => 'العنوان';
@@ -314,16 +369,41 @@ class AppLocalizationsAr extends AppLocalizations {
   String get estimatorTitle => 'احسب تكلفة مشروعك';
 
   @override
-  String get estStepType => 'نوع المبنى';
+  String get estimatorSubtitle =>
+      'اختر مواصفات مشروعك وشاهد التكلفة التقديرية مباشرة.';
 
   @override
-  String get estStepFloors => 'عدد الطوابق';
+  String get estSecType => 'نوع المشروع';
 
   @override
-  String get estStepArea => 'المساحة (م²)';
+  String get estSecFloors => 'عدد الطوابق';
 
   @override
-  String get estStepFinish => 'مستوى التشطيب';
+  String get estSecArea => 'مساحة الطابق';
+
+  @override
+  String get estSecFinish => 'مستوى الإكساء';
+
+  @override
+  String get estSecExtras => 'الرفاهية والإضافات';
+
+  @override
+  String get estAreaHint => 'مساحة الطابق الواحد';
+
+  @override
+  String get estExtrasHint => 'اختياري';
+
+  @override
+  String get estAreaUnit => 'م²';
+
+  @override
+  String get estFloorsUnit => 'طوابق';
+
+  @override
+  String get estPerSqm => '/ م²';
+
+  @override
+  String get estPerFloor => '/ طابق';
 
   @override
   String get estVilla => 'فيلا';
@@ -335,34 +415,128 @@ class AppLocalizationsAr extends AppLocalizations {
   String get estTower => 'برج';
 
   @override
+  String get estVillaDesc => 'سكن خاص بتصميم مستقل وخصوصية تامة.';
+
+  @override
+  String get estBuildingDesc => 'سكني أو تجاري متعدد الطوابق.';
+
+  @override
+  String get estTowerDesc => 'مشاريع عالية بأنظمة إنشائية متقدمة.';
+
+  @override
   String get estEconomic => 'اقتصادي';
 
   @override
-  String get estStandard => 'متوسط';
+  String get estStandard => 'قياسي';
 
   @override
   String get estLuxury => 'فاخر';
 
   @override
-  String get estBack => 'السابق';
+  String get estEco1 => 'بلاط سيراميك محلي';
 
   @override
-  String get estNext => 'التالي';
+  String get estEco2 => 'دهان بلاستيك وأسقف عادية';
+
+  @override
+  String get estEco3 => 'أبواب خشب MDF ونوافذ ألمنيوم';
+
+  @override
+  String get estEco4 => 'أدوات صحية وتمديدات أساسية';
+
+  @override
+  String get estStd1 => 'بورسلان مستورد';
+
+  @override
+  String get estStd2 => 'ديكورات جبسية وإنارة سبوت';
+
+  @override
+  String get estStd3 => 'أبواب خشب طبيعي ونوافذ ألمنيوم عازل';
+
+  @override
+  String get estStd4 => 'أدوات صحية ومطبخ بجودة متوسطة';
+
+  @override
+  String get estLux1 => 'رخام وحجر طبيعي';
+
+  @override
+  String get estLux2 => 'أسقف جبسية بإنارة مخفية وتصميم داخلي';
+
+  @override
+  String get estLux3 => 'خشب جوز وأبواب مصفحة ونوافذ دبل جلاس';
+
+  @override
+  String get estLux4 => 'أدوات صحية وإنارة ومطبخ من ماركات عالمية';
+
+  @override
+  String get estXBasement => 'قبو';
+
+  @override
+  String get estXPool => 'مسبح';
+
+  @override
+  String get estXLandscaping => 'حديقة وتنسيق خارجي';
+
+  @override
+  String get estXWall => 'سور وبوابة رئيسية';
+
+  @override
+  String get estXElevator => 'مصعد';
+
+  @override
+  String get estXAc => 'تكييف مركزي';
+
+  @override
+  String get estXHeating => 'تدفئة أرضية';
+
+  @override
+  String get estXSmart => 'نظام منزل ذكي';
+
+  @override
+  String get estXSolar => 'طاقة شمسية';
+
+  @override
+  String get estXSecurity => 'كاميرات ونظام حماية';
 
   @override
   String get estResultTitle => 'التكلفة التقديرية';
 
   @override
-  String get estResultNote => 'سعر تقديري أولي، غير نهائي';
+  String get estResultNote =>
+      'تقدير أولي بهامش ±15%. السعر النهائي يُحدد بعد دراسة الموقع والمخططات.';
 
   @override
-  String get estWhatsappCta => 'احصل على عرض سعر دقيق عبر واتساب';
+  String get estTotalArea => 'المساحة الكلية';
 
   @override
-  String get estContactCta => 'تواصل معنا للاستفسار';
+  String get estRate => 'سعر المتر';
 
   @override
-  String get estCurrency => 'ل.س';
+  String get estBaseCost => 'تكلفة البناء';
+
+  @override
+  String get estExtrasCost => 'الإضافات';
+
+  @override
+  String get estWhatsappCta => 'اطلب عرض سعر دقيق';
+
+  @override
+  String get estQuoteShort => 'اطلب عرض سعر';
+
+  @override
+  String get estWaIntro => 'مرحباً، أرغب بعرض سعر لمشروع بالمواصفات التالية:';
+
+  @override
+  String get adminPricingTitle => 'تسعير الحاسبة (بالدولار)';
+
+  @override
+  String get adminPricingRateHint => 'سعر المتر';
+
+  @override
+  String get adminPricingSave => 'حفظ التسعير';
+
+  @override
+  String get adminSaved => 'تم الحفظ';
 
   @override
   String get navHome => 'الرئيسية';
@@ -404,71 +578,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get projectsPageTitle => 'مشاريعنا';
 
   @override
-  String get projectsPageSubtitle =>
-      'من الفكرة إلى التسليم، إليك بعض ما أنجزناه وما يمكننا تنفيذه';
-
-  @override
-  String get completedProjectsTitle => 'مشاريع منفذة';
-
-  @override
-  String get completedProjectsSubtitle => 'نماذج فعلية من أعمالنا المسلّمة';
-
-  @override
-  String get potentialProjectsTitle => 'مشاريع يمكننا تنفيذها';
-
-  @override
-  String get potentialProjectsSubtitle =>
-      'أفكار ونماذج توضح إمكانياتنا لمشروعك القادم';
-
-  @override
-  String get projectCardPhoto => 'صورة المشروع';
-
-  @override
-  String get proj1Title => 'برج النخيل';
-
-  @override
-  String get proj1Tag => 'برج سكني';
-
-  @override
-  String get proj1Desc => 'برج سكني من 12 طابق بمرافق مشتركة كاملة.';
-
-  @override
-  String get proj2Title => 'فيلا الروضة';
-
-  @override
-  String get proj2Tag => 'فيلا';
-
-  @override
-  String get proj2Desc => 'فيلا خاصة بتصميم عصري ومساحات خارجية واسعة.';
-
-  @override
-  String get proj3Title => 'عمارة الياسمين';
-
-  @override
-  String get proj3Tag => 'عمارة';
-
-  @override
-  String get proj3Desc => 'عمارة سكنية من 6 طوابق بواجهة حجرية.';
-
-  @override
-  String get proj4Title => 'مجمع تجاري مقترح';
-
-  @override
-  String get proj4Tag => 'تجاري';
-
-  @override
-  String get proj4Desc => 'نموذج لمجمع محلات بمساحات تأجير مرنة.';
-
-  @override
-  String get proj5Title => 'برج مكاتب مقترح';
-
-  @override
-  String get proj5Tag => 'برج';
-
-  @override
-  String get proj5Desc => 'نموذج لبرج إداري بمعايير بيئية حديثة.';
-
-  @override
   String get rentalPageTitle => 'تأجير المعدات';
 
   @override
@@ -491,9 +600,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get filterSize => 'الحجم';
-
-  @override
-  String get filterPrice => 'السعر (يومي)';
 
   @override
   String get perDay => '/ يوم';
@@ -584,9 +690,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get cartContinueShopping => 'متابعة التسوق';
 
   @override
-  String get filterPriceSale => 'السعر';
-
-  @override
   String get projDetailLocation => 'الموقع';
 
   @override
@@ -618,4 +721,94 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get contactSentConfirmation =>
       'تم إرسال رسالتك بنجاح، سنتواصل معك قريباً.';
+
+  @override
+  String get projectsPageSubtitle =>
+      'من الفكرة إلى التسليم، إليك بعض ما أنجزناه.';
+
+  @override
+  String get catalogRentBadge => 'للإيجار';
+
+  @override
+  String get catalogSaleBadge => 'للبيع';
+
+  @override
+  String get catalogSearchHint => 'ابحث عن معدة...';
+
+  @override
+  String get catalogSortNewest => 'الأحدث';
+
+  @override
+  String get catalogSortPriceLow => 'السعر: من الأقل';
+
+  @override
+  String get catalogSortPriceHigh => 'السعر: من الأعلى';
+
+  @override
+  String catalogResults(int count) {
+    return '$count نتيجة';
+  }
+
+  @override
+  String get catalogClearFilters => 'مسح الفلاتر';
+
+  @override
+  String get catalogNotFound => 'المنتج غير موجود';
+
+  @override
+  String get catalogBack => 'رجوع';
+
+  @override
+  String get catalogSpecs => 'المواصفات';
+
+  @override
+  String get catalogQuantity => 'الكمية';
+
+  @override
+  String get catalogDays => 'عدد الأيام';
+
+  @override
+  String get cartDays => 'يوم';
+
+  @override
+  String get cartAdded => 'تمت الإضافة للسلة';
+
+  @override
+  String get projCatVilla => 'فيلا';
+
+  @override
+  String get projCatBuilding => 'عمارة';
+
+  @override
+  String get projCatTower => 'برج';
+
+  @override
+  String get projCatCommercial => 'تجاري';
+
+  @override
+  String get projStatusCompleted => 'منفذة';
+
+  @override
+  String get projStatusInProgress => 'قيد التنفيذ';
+
+  @override
+  String get projViewDetails => 'عرض التفاصيل';
+
+  @override
+  String get projViewAll => 'كل المشاريع';
+
+  @override
+  String get projNoResults => 'ما في مشاريع مطابقة لهاد الفلتر';
+
+  @override
+  String get projNotFound => 'المشروع غير موجود';
+
+  @override
+  String get projRelated => 'مشاريع مشابهة';
+
+  @override
+  String get projCtaTitle => 'عندك مشروع مشابه؟';
+
+  @override
+  String get projCtaSubtitle => 'احسب التكلفة التقديرية لمشروعك خلال دقائق.';
 }

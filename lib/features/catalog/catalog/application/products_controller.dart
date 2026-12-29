@@ -3,7 +3,7 @@ import '../domain/product.dart';
 
 part 'products_controller.g.dart';
 
-@riverpod
+@Riverpod(keepAlive: true)
 class ProductsController extends _$ProductsController {
   @override
   List<Product> build() => [

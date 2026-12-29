@@ -8,7 +8,6 @@ import '../widgets/team_section.dart';
 import '../../../../core/widgets/app_scaffold.dart';
 import '../../../../core/widgets/app_footer.dart';
 import '../../../../core/widgets/page_header.dart';
-import '../../../../core/widgets/whatsapp_floating_button.dart';
 import '../../../../core/widgets/reveal_on_scroll.dart';
 import '../../../../core/localization/l10n_extension.dart';
 
@@ -32,7 +31,6 @@ class AboutPage extends StatelessWidget {
             const AppFooter(),
           ]),
         ),
-        const WhatsAppFloatingButton(),
       ]),
     );
   }

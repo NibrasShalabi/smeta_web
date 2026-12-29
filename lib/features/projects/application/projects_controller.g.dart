@@ -20,7 +20,7 @@ final class ProjectsControllerProvider
         argument: null,
         retry: null,
         name: r'projectsControllerProvider',
-        isAutoDispose: true,
+        isAutoDispose: false,
         dependencies: null,
         $allTransitiveDependencies: null,
       );
@@ -42,7 +42,7 @@ final class ProjectsControllerProvider
 }
 
 String _$projectsControllerHash() =>
-    r'1140032a18c6ef88d3754fd394c506ff8953135a';
+    r'ecd1d9066e3ae20858d079ceab335fda5efd3f2c';
 
 abstract class _$ProjectsController extends $Notifier<List<Project>> {
   List<Project> build();

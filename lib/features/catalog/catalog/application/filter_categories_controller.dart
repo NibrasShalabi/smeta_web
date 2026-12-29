@@ -3,7 +3,7 @@ import '../domain/filter_category.dart';
 
 part 'filter_categories_controller.g.dart';
 
-@riverpod
+@Riverpod(keepAlive: true)
 class FilterCategoriesController extends _$FilterCategoriesController {
   @override
   List<FilterCategory> build() => [

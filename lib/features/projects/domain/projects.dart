@@ -1,12 +1,18 @@
+enum ProjectCategory { villa, building, tower, commercial }
+
+enum ProjectStatus { completed, inProgress }
+
 class Project {
   final String id;
-  final String title, tag, description, location, duration;
+  final String title, description, location, duration;
+  final ProjectCategory category;
+  final ProjectStatus status;
   final int floors;
   final double area;
-  final bool isCompleted;
+  final String? imageUrl; // Cloudinary لاحقاً
 
   const Project({
-    required this.id, required this.title, required this.tag, required this.description,
-    this.location = '', this.duration = '', this.floors = 0, this.area = 0, this.isCompleted = true,
+    required this.id, required this.title, required this.description, required this.category,
+    this.status = ProjectStatus.completed, this.location = '', this.duration = '', this.floors = 0, this.area = 0, this.imageUrl,
   });
 }

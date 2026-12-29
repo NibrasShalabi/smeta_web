@@ -20,7 +20,7 @@ final class ProductsControllerProvider
         argument: null,
         retry: null,
         name: r'productsControllerProvider',
-        isAutoDispose: true,
+        isAutoDispose: false,
         dependencies: null,
         $allTransitiveDependencies: null,
       );
@@ -42,7 +42,7 @@ final class ProductsControllerProvider
 }
 
 String _$productsControllerHash() =>
-    r'd1c5496adefba1cb27cd56e1fd09f16d472fa704';
+    r'912b62bcf187d50fb5c21c08d4727d9d81db8bfb';
 
 abstract class _$ProductsController extends $Notifier<List<Product>> {
   List<Product> build();

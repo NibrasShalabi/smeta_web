@@ -16,7 +16,6 @@ import '../widgets/contact_section.dart';
 import '../widgets/map_section.dart';
 import '../../../../core/widgets/app_scaffold.dart';
 import '../../../../core/widgets/app_footer.dart';
-import '../../../../core/widgets/whatsapp_floating_button.dart';
 
 class HomePage extends ConsumerStatefulWidget {
   const HomePage({super.key});
@@ -56,7 +55,6 @@ class _HomePageState extends ConsumerState<HomePage> {
             const AppFooter(),
           ]),
         ),
-        const WhatsAppFloatingButton(),
       ]),
     );
   }

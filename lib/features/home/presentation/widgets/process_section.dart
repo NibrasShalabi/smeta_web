@@ -13,39 +13,50 @@ class ProcessSection extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l = context.l10n;
-    final steps = [(l.step1Title, l.step1Desc), (l.step2Title, l.step2Desc), (l.step3Title, l.step3Desc), (l.step4Title, l.step4Desc)];
+    final steps = [
+      (l.step1Title, l.step1Desc), (l.step2Title, l.step2Desc), (l.step3Title, l.step3Desc),
+      (l.step4Title, l.step4Desc), (l.step5Title, l.step5Desc), (l.step6Title, l.step6Desc),
+    ];
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 80),
       child: Column(children: [
         SectionHeader(title: l.processTitle, subtitle: l.processSubtitle),
         const SizedBox(height: 50),
         LayoutBuilder(builder: (_, c) {
-          final isMobile = AppBreakpoints.isMobile(c.maxWidth);
-          final children = [
-            for (final s in steps)
-              SizedBox(
-                width: isMobile ? c.maxWidth : c.maxWidth / 4 - 24,
-                child: Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 12),
-                  child: StaggeredReveal(
-                    children: [
-                      Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                        Container(width: 11, height: 11, decoration: const BoxDecoration(color: AppColors.gold, shape: BoxShape.circle)),
-                        const SizedBox(height: 20),
-                        Text(s.$1, style: AppTextStyles.bodyAr.copyWith(color: AppColors.textPrimary, fontWeight: FontWeight.bold, fontSize: 16)),
-                        const SizedBox(height: 8),
-                        Text(s.$2, style: AppTextStyles.bodyAr.copyWith(fontSize: 13)),
-                      ]),
-                    ],
-                  ),
-                ),
-              ),
-          ];
-          return isMobile
-              ? Column(children: [for (final c in children) Padding(padding: const EdgeInsets.only(bottom: 32), child: c)])
-              : Row(children: children);
+          final perRow = AppBreakpoints.isDesktop(c.maxWidth) ? 6 : AppBreakpoints.isTablet(c.maxWidth) ? 3 : 1;
+          final width = (c.maxWidth / perRow).floorToDouble();
+          return Wrap(runSpacing: 36, children: [
+            for (var i = 0; i < steps.length; i++)
+              SizedBox(width: width, child: _StepTile(number: i + 1, title: steps[i].$1, desc: steps[i].$2, isLast: (i + 1) % perRow == 0)),
+          ]);
         }),
       ]),
     );
   }
+}
+
+class _StepTile extends StatelessWidget {
+  final int number;
+  final String title, desc;
+  final bool isLast;
+  const _StepTile({required this.number, required this.title, required this.desc, required this.isLast});
+
+  @override
+  Widget build(BuildContext context) => Padding(
+        padding: const EdgeInsetsDirectional.only(end: 20),
+        child: StaggeredReveal(children: [
+          Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Row(children: [
+              Text(number.toString().padLeft(2, '0'),
+                  style: AppTextStyles.headlineAr.copyWith(color: AppColors.gold, fontSize: 26)),
+              const SizedBox(width: 12),
+              if (!isLast) Expanded(child: Container(height: 1, color: AppColors.gold.withValues(alpha: .3))),
+            ]),
+            const SizedBox(height: 16),
+            Text(title, style: AppTextStyles.bodyAr.copyWith(color: AppColors.textPrimary, fontWeight: FontWeight.bold, fontSize: 16)),
+            const SizedBox(height: 8),
+            Text(desc, style: AppTextStyles.bodyAr.copyWith(fontSize: 13)),
+          ]),
+        ]),
+      );
 }

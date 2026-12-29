@@ -20,7 +20,7 @@ final class CartControllerProvider
         argument: null,
         retry: null,
         name: r'cartControllerProvider',
-        isAutoDispose: true,
+        isAutoDispose: false,
         dependencies: null,
         $allTransitiveDependencies: null,
       );
@@ -41,7 +41,7 @@ final class CartControllerProvider
   }
 }
 
-String _$cartControllerHash() => r'82ae81d74da8bf9d3a936674165228262c4fdef9';
+String _$cartControllerHash() => r'42c23d1cab4bd6ecd20e8d11ebfbf6a61a7634f9';
 
 abstract class _$CartController extends $Notifier<List<CartEntry>> {
   List<CartEntry> build();

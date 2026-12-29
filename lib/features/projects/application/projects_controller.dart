@@ -3,16 +3,17 @@ import '../domain/projects.dart';
 
 part 'projects_controller.g.dart';
 
-@riverpod
+@Riverpod(keepAlive: true)
 class ProjectsController extends _$ProjectsController {
+  // TODO: بيانات تجريبية — تُستبدل بمشاريع الشركة الحقيقية من لوحة الأدمن
   @override
-  List<Project> build() => [
-    const Project(id: 'pr1', title: 'برج النخيل', tag: 'برج سكني', description: 'برج سكني من 12 طابق بمرافق مشتركة كاملة.', isCompleted: true),
-    const Project(id: 'pr2', title: 'فيلا الروضة', tag: 'فيلا', description: 'فيلا خاصة بتصميم عصري ومساحات خارجية واسعة.', isCompleted: true),
-    const Project(id: 'pr3', title: 'عمارة الياسمين', tag: 'عمارة', description: 'عمارة سكنية من 6 طوابق بواجهة حجرية.', isCompleted: true),
-    const Project(id: 'pr4', title: 'مجمع تجاري مقترح', tag: 'تجاري', description: 'نموذج لمجمع محلات بمساحات تأجير مرنة.', isCompleted: false),
-    const Project(id: 'pr5', title: 'برج مكاتب مقترح', tag: 'برج', description: 'نموذج لبرج إداري بمعايير بيئية حديثة.', isCompleted: false),
-  ];
+  List<Project> build() => const [
+        Project(id: 'pr1', title: 'برج النخيل', category: ProjectCategory.tower, description: 'برج سكني من 12 طابق بمرافق مشتركة كاملة وواجهات زجاجية.', location: 'دمشق', duration: '30 شهر', floors: 12, area: 9600),
+        Project(id: 'pr2', title: 'فيلا الروضة', category: ProjectCategory.villa, description: 'فيلا خاصة بتصميم عصري ومساحات خارجية واسعة ومسبح.', location: 'يعفور', duration: '14 شهر', floors: 2, area: 650),
+        Project(id: 'pr3', title: 'عمارة الياسمين', category: ProjectCategory.building, description: 'عمارة سكنية من 6 طوابق بواجهة حجرية.', location: 'المزة', duration: '18 شهر', floors: 6, area: 2400),
+        Project(id: 'pr4', title: 'مجمع الشام التجاري', category: ProjectCategory.commercial, status: ProjectStatus.inProgress, description: 'مجمع محلات ومكاتب بمساحات مرنة ومواقف سيارات.', location: 'دمشق', duration: '24 شهر', floors: 4, area: 5200),
+        Project(id: 'pr5', title: 'فيلا التلال', category: ProjectCategory.villa, status: ProjectStatus.inProgress, description: 'فيلا فاخرة بإطلالة جبلية وإكساء حجري كامل.', location: 'الديماس', duration: '12 شهر', floors: 3, area: 720),
+      ];
 
   void add(Project p) => state = [...state, p];
   void update(Project p) => state = [for (final x in state) if (x.id == p.id) p else x];

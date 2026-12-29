@@ -12,6 +12,7 @@ import '../../../../core/theme/app_colors.dart';
 import '../../../../core/theme/app_text_styles.dart';
 import '../../../../core/localization/l10n_extension.dart';
 import '../../../../core/application/company_settings_controller.dart';
+import '../../../../core/utils/money.dart';
 class CartPage extends ConsumerWidget {
   const CartPage({super.key});
 
@@ -59,7 +60,8 @@ class CartPage extends ConsumerWidget {
                                 ),
                               ),
                               Text(
-                                controller.total.round().toString(),
+                                usd.format(controller.total),
+                                textDirection: TextDirection.ltr,
                                 style: AppTextStyles.headlineAr.copyWith(
                                   fontSize: 24,
                                   color: AppColors.gold,
@@ -74,7 +76,8 @@ class CartPage extends ConsumerWidget {
                               label: l.cartCheckoutWhatsapp,
                               onPressed: () {
                                 final lines = entries
-                                    .map((e) => '${e.name} x${e.quantity}')
+                                    .map((e) => '• ${e.name} × ${e.quantity}${e.priceUnit.isEmpty ? '' : ' × ${e.days} ${l.cartDays}'} = ${usd.format(e.lineTotal)}')
+                                    .followedBy(['${l.cartTotal}: ${usd.format(controller.total)}'])
                                     .join('\n');
                                 launchUrl(
                                   Uri.parse(

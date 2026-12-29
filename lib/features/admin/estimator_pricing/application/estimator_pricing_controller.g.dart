@@ -14,14 +14,14 @@ final estimatorPricingControllerProvider =
     EstimatorPricingControllerProvider._();
 
 final class EstimatorPricingControllerProvider
-    extends $NotifierProvider<EstimatorPricingController, PricingTable> {
+    extends $NotifierProvider<EstimatorPricingController, EstimatorPricing> {
   EstimatorPricingControllerProvider._()
     : super(
         from: null,
         argument: null,
         retry: null,
         name: r'estimatorPricingControllerProvider',
-        isAutoDispose: true,
+        isAutoDispose: false,
         dependencies: null,
         $allTransitiveDependencies: null,
       );
@@ -34,28 +34,29 @@ final class EstimatorPricingControllerProvider
   EstimatorPricingController create() => EstimatorPricingController();
 
   /// {@macro riverpod.override_with_value}
-  Override overrideWithValue(PricingTable value) {
+  Override overrideWithValue(EstimatorPricing value) {
     return $ProviderOverride(
       origin: this,
-      providerOverride: $SyncValueProvider<PricingTable>(value),
+      providerOverride: $SyncValueProvider<EstimatorPricing>(value),
     );
   }
 }
 
 String _$estimatorPricingControllerHash() =>
-    r'e062379a6dd081b93e791bc2a4dcb0dca5a19502';
+    r'af7f8a691e1c37f74ed0c836d5c0066b8e76622c';
 
-abstract class _$EstimatorPricingController extends $Notifier<PricingTable> {
-  PricingTable build();
+abstract class _$EstimatorPricingController
+    extends $Notifier<EstimatorPricing> {
+  EstimatorPricing build();
   @$mustCallSuper
   @override
   WhenComplete runBuild() {
-    final ref = this.ref as $Ref<PricingTable, PricingTable>;
+    final ref = this.ref as $Ref<EstimatorPricing, EstimatorPricing>;
     final element =
         ref.element
             as $ClassProviderElement<
-              AnyNotifier<PricingTable, PricingTable>,
-              PricingTable,
+              AnyNotifier<EstimatorPricing, EstimatorPricing>,
+              EstimatorPricing,
               Object?,
               Object?
             >;

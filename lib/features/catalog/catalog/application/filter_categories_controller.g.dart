@@ -22,7 +22,7 @@ final class FilterCategoriesControllerProvider
         argument: null,
         retry: null,
         name: r'filterCategoriesControllerProvider',
-        isAutoDispose: true,
+        isAutoDispose: false,
         dependencies: null,
         $allTransitiveDependencies: null,
       );
@@ -44,7 +44,7 @@ final class FilterCategoriesControllerProvider
 }
 
 String _$filterCategoriesControllerHash() =>
-    r'918991d7556faba74c7f8314916c0995d8609203';
+    r'ff14d1c87b9074ffccef87fe6f98694dfc7502e8';
 
 abstract class _$FilterCategoriesController
     extends $Notifier<List<FilterCategory>> {

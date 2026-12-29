@@ -7,6 +7,8 @@ import '../../../../../core/widgets/admin/admin_text_field.dart';
 import '../../../../../core/widgets/app_button.dart';
 import '../../../../projects/application/projects_controller.dart';
 import '../../../../projects/domain/projects.dart';
+import '../../../../projects/presentation/project_labels.dart';
+import '../../../../../core/localization/l10n_extension.dart';
 
 
 class AdminProjectsPage extends ConsumerWidget {
@@ -14,13 +16,14 @@ class AdminProjectsPage extends ConsumerWidget {
 
   void _openForm(BuildContext context, WidgetRef ref, {Project? existing}) {
     final title = TextEditingController(text: existing?.title);
-    final tag = TextEditingController(text: existing?.tag);
     final desc = TextEditingController(text: existing?.description);
     final location = TextEditingController(text: existing?.location);
     final duration = TextEditingController(text: existing?.duration);
     final floors = TextEditingController(text: existing?.floors.toString());
     final area = TextEditingController(text: existing?.area.toString());
-    bool isCompleted = existing?.isCompleted ?? true;
+    var category = existing?.category ?? ProjectCategory.villa;
+    var status = existing?.status ?? ProjectStatus.completed;
+    final l = context.l10n;
 
     showDialog(context: context, builder: (ctx) => StatefulBuilder(builder: (ctx, setState) => AlertDialog(
       backgroundColor: AppColors.navySurface,
@@ -28,7 +31,21 @@ class AdminProjectsPage extends ConsumerWidget {
       content: SizedBox(width: 420, child: SingleChildScrollView(child: Column(children: [
         AdminTextField(label: 'عنوان المشروع', controller: title),
         const SizedBox(height: 12),
-        AdminTextField(label: 'التصنيف', controller: tag),
+        Row(children: [
+          Expanded(child: DropdownButtonFormField<ProjectCategory>(
+            initialValue: category, dropdownColor: AppColors.navySurface,
+            decoration: const InputDecoration(labelText: 'التصنيف'),
+            items: [for (final c in ProjectCategory.values) DropdownMenuItem(value: c, child: Text(l.categoryLabel(c)))],
+            onChanged: (v) => setState(() => category = v!),
+          )),
+          const SizedBox(width: 12),
+          Expanded(child: DropdownButtonFormField<ProjectStatus>(
+            initialValue: status, dropdownColor: AppColors.navySurface,
+            decoration: const InputDecoration(labelText: 'الحالة'),
+            items: [for (final s in ProjectStatus.values) DropdownMenuItem(value: s, child: Text(l.statusLabel(s)))],
+            onChanged: (v) => setState(() => status = v!),
+          )),
+        ]),
         const SizedBox(height: 12),
         AdminTextField(label: 'الوصف', controller: desc, maxLines: 3),
         const SizedBox(height: 12),
@@ -41,20 +58,15 @@ class AdminProjectsPage extends ConsumerWidget {
           const SizedBox(width: 12),
           Expanded(child: AdminTextField(label: 'المساحة (م²)', controller: area, keyboardType: TextInputType.number)),
         ]),
-        const SizedBox(height: 12),
-        Row(children: [
-          Checkbox(value: isCompleted, activeColor: AppColors.gold, onChanged: (v) => setState(() => isCompleted = v!)),
-          Text('مشروع منفذ (غير محدد = مقترح)', style: AppTextStyles.bodyAr.copyWith(fontSize: 13)),
-        ]),
       ]))),
       actions: [
         TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('إلغاء')),
         AppButton.primary(label: 'حفظ', onPressed: () {
           final project = Project(
             id: existing?.id ?? DateTime.now().millisecondsSinceEpoch.toString(),
-            title: title.text.trim(), tag: tag.text.trim(), description: desc.text.trim(),
+            title: title.text.trim(), category: category, status: status, description: desc.text.trim(),
             location: location.text.trim(), duration: duration.text.trim(),
-            floors: int.tryParse(floors.text) ?? 0, area: double.tryParse(area.text) ?? 0, isCompleted: isCompleted,
+            floors: int.tryParse(floors.text) ?? 0, area: double.tryParse(area.text) ?? 0, imageUrl: existing?.imageUrl,
           );
           existing == null ? ref.read(projectsControllerProvider.notifier).add(project) : ref.read(projectsControllerProvider.notifier).update(project);
           Navigator.pop(ctx);
@@ -79,7 +91,7 @@ class AdminProjectsPage extends ConsumerWidget {
               child: Row(children: [
                 Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(p.title, style: AppTextStyles.bodyAr.copyWith(color: AppColors.textPrimary, fontWeight: FontWeight.bold)),
-                  Text('${p.tag} · ${p.isCompleted ? "منفذ" : "مقترح"}', style: AppTextStyles.bodyAr.copyWith(fontSize: 12, color: AppColors.textSecondary)),
+                  Text('${context.l10n.categoryLabel(p.category)} · ${context.l10n.statusLabel(p.status)}', style: AppTextStyles.bodyAr.copyWith(fontSize: 12, color: AppColors.textSecondary)),
                 ])),
                 IconButton(icon: const Icon(Icons.edit, color: AppColors.gold, size: 20), onPressed: () => _openForm(context, ref, existing: p)),
                 IconButton(icon: const Icon(Icons.delete_outline, color: AppColors.error, size: 20), onPressed: () => ref.read(projectsControllerProvider.notifier).remove(p.id)),

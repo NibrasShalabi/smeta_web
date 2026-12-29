@@ -7,8 +7,10 @@ import '../../features/admin/projects_management/presentation/pages/admin_projec
 import '../../features/admin/settings/presentation/pages/admin_settings_page.dart';
 import '../../features/cart/presentation/pages/cart_page.dart';
 import '../../features/catalog/catalog/presentation/pages/admin_catalog_page.dart';
+import '../../features/catalog/catalog/presentation/pages/product_detail_page.dart';
 import '../../features/estimator/presentation/pages/estimator_page.dart';
 import '../../features/home/presentation/pages/home_page.dart';
+import '../../features/projects/presentation/pages/project_detail_page.dart';
 import '../../features/projects/presentation/pages/projects_page.dart';
 import '../../features/rental/presentation/pages/rental_page.dart';
 import '../../features/sales/presentation/pages/sales_page.dart';
@@ -20,11 +22,13 @@ class AppRouter {
     initialLocation: '/',
     routes: [
       GoRoute(path: '/', builder: (context, state) => const HomePage()),
-      // TODO: باقي الصفحات لما تجهز
       GoRoute(path: '/about', builder: (context, state) => const AboutPage()),
       GoRoute(path: '/projects', builder: (context, state) => const ProjectsPage()),
+      GoRoute(path: '/projects/:id', builder: (context, state) => ProjectDetailPage(id: state.pathParameters['id']!)),
       GoRoute(path: '/rental', builder: (context, state) => const RentalPage()),
+      GoRoute(path: '/rental/:id', builder: (context, state) => ProductDetailPage(id: state.pathParameters['id']!)),
       GoRoute(path: '/sales', builder: (context, state) => const SalesPage()),
+      GoRoute(path: '/sales/:id', builder: (context, state) => ProductDetailPage(id: state.pathParameters['id']!)),
       GoRoute(path: '/estimator', builder: (context, state) => const EstimatorPage()),
       GoRoute(path: '/cart', builder: (context, state) => const CartPage()),
       GoRoute(path: '/admin/login', builder: (context, state) => const AdminLoginPage()),

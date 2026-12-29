@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:url_launcher/url_launcher.dart';
 import '../../../../core/theme/app_colors.dart';
 import '../../../../core/theme/app_text_styles.dart';
 import '../../../../core/localization/l10n_extension.dart';
@@ -8,6 +9,7 @@ import '../../../../core/widgets/app_button.dart';
 import '../../../../core/application/company_settings_controller.dart';
 import '../../../contact/application/contact_messages_controller.dart';
 import '../../../contact/domain/contact_message.dart';
+import '../../data/services_catalog.dart';
 
 class ContactSection extends ConsumerStatefulWidget {
   const ContactSection({super.key});
@@ -61,13 +63,18 @@ class _ContactSectionState extends ConsumerState<ContactSection> {
       const SizedBox(height: 16),
       DropdownButtonFormField<String>(
         initialValue: _service, decoration: _dec(l.contactFormServiceHint),
-        items: <String>[l.service1Title, l.service2Title, l.service3Title].map((s) => DropdownMenuItem(value: s, child: Text(s))).toList(),
+        items: ServicesCatalog.of(l).map((e) => e.title).map((s) => DropdownMenuItem(value: s, child: Text(s))).toList(),
         onChanged: (v) => setState(() => _service = v),
       ),
       const SizedBox(height: 16),
       TextField(controller: _message, maxLines: 5, style: AppTextStyles.bodyAr, decoration: _dec(l.contactFormMessageHint)),
       const SizedBox(height: 20),
       AppButton.primary(label: l.contactFormSubmit, onPressed: _submit),
+      const SizedBox(height: 12),
+      AppButton.primary(
+        label: l.contactDirect,
+        onPressed: () => launchUrl(Uri.parse('https://wa.me/${settings.whatsappNumber}'), mode: LaunchMode.externalApplication),
+      ),
     ]);
 
     final info = Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
